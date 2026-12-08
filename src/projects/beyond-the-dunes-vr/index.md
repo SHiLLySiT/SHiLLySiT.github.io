@@ -1,7 +1,7 @@
 ---
 title: Beyond the Dunes VR
 date: 2023-11-01
-company: "default"
+company: nmu
 cover: "/projects/beyond-the-dunes-vr/cover_art.webp"
 media: [
   "/projects/beyond-the-dunes-vr/screenshot1.webp",

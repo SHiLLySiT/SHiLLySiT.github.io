@@ -1,7 +1,7 @@
 ---
 title: What the Fanta
 date: 2023-09-01
-company: "default"
+company: ifthen
 cover: "/projects/what-the-fanta/landing.webp"
 media: [
   "/projects/what-the-fanta/landing.webp",
