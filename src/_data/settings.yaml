@@ -70,6 +70,14 @@
       name: "Flippfly",
       icon: "/media/company-logos/flippfly.png",
     },
+    ifthen: {
+      name: "IfThen",
+      icon: "/media/company-logos/ifthen.png",
+    },
+    nmu: {
+      name: "New Mexico State University",
+      icon: "/media/company-logos/nmu.png",
+    },
   },
   # TODO: implement quote somewhere
   quotes: {
